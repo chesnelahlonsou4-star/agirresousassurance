@@ -1,0 +1,6 @@
+{
+  "name": "ARA - Agir Résous Assurance",
+  "description": "Plateforme officielle de l'association ARA pour la présentation et le dépôt de dossiers de financement de projets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
